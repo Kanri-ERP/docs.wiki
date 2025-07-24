@@ -1,4 +1,4 @@
-[Home](Home.md) > Regras de Negócio
+[Home](Home) > Regras de Negócio
 
 # Regras de Negócio
 

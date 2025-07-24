@@ -10,7 +10,7 @@ A documentação está organizada para garantir rastreabilidade entre histórias
 
 ---
 
-- [Histórias de Usuários](user-stories.md)
-- [Especificação dos Casos de Uso](use-cases-specifications.md)
-- [Regras de Negócio](business-rules.md)
-- [Matriz de Rastreabilidade](requirements-traceability.md)
+- [Histórias de Usuários](user-stories)
+- [Especificação dos Casos de Uso](use-cases-specifications)
+- [Regras de Negócio](business-rules)
+- [Matriz de Rastreabilidade](requirements-traceability)

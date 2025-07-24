@@ -1,4 +1,4 @@
-[Home](Home.md) > Matriz de Rastreabilidade
+[Home](Home) > Matriz de Rastreabilidade
 
 # Matriz de Rastreabilidade de Requisitos
 
@@ -6,7 +6,7 @@
 
 | História de Usuário | Caso de Uso | Regra de Negócio | Critério de Aceitação |
 |---------------------|-------------|------------------|----------------------|
-| [US-001](user-stories.md#us-001) | [UC-001](use-cases-specifications.md#uc-001---listar-fornecedores) | [RN-001](business-rules.md#rn-001) [RN-002](business-rules.md#rn-002) | Listagem apresenta todos os fornecedores cadastrados |
+| [US-001](user-stories#us-001) | [UC-001](use-cases-specifications#uc-001---listar-fornecedores) | [RN-001](business-rules#rn-001) [RN-002](business-rules#rn-002) | Listagem apresenta todos os fornecedores cadastrados |
 | [US-002](user-stories.md#us-002) | [UC-001](use-cases-specifications.md#uc-001---listar-fornecedores) | [RN-006](business-rules.md#rn-006) | Pesquisa funciona conforme o usuário digita |
 | [US-003](user-stories.md#us-003) | [UC-001](use-cases-specifications.md#uc-001---listar-fornecedores) | [RN-002](business-rules.md#rn-002) | Colunas exibidas conforme especificação |
 | [US-004](user-stories.md#us-004) | [UC-001](use-cases-specifications.md#uc-001---listar-fornecedores) | [RN-002](business-rules.md#rn-002) | Botões de ação disponíveis na coluna Ações |
@@ -59,4 +59,4 @@
 |---------------------|-------------|------------------|----------------------|
 | [US-022](user-stories.md#us-022) | [UC-011](use-cases-specifications.md#uc-011---lancar-resultados-producao) | [RN-018](business-rules.md#rn-018) [RN-019](business-rules.md#rn-019) | Resultados lançados corretamente |
 
-[Histórias de Usuário](user-stories.md) | [Casos de Uso](use-cases-specifications.md) | [Regras de Negócio](business-rules.md) 
+[Histórias de Usuário](user-stories) | [Casos de Uso](use-cases-specifications) | [Regras de Negócio](business-rules) 
