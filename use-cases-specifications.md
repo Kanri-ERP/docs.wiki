@@ -181,7 +181,7 @@
 
 ## RF007 - Lançar Resultados de Produção
 
-### UC-011 - Lançar Resultados Produção
+### UC-011 - Lançar Resultados Producao
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Separação de matéria-prima realizada.
 - **Fluxo Principal:**
