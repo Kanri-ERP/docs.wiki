@@ -2,7 +2,8 @@
 
 # Histórias de Usuários
 
-## RF001 - Manter Fornecedores {#rf001}
+## RF001
+**Manter Fornecedores**
 
 - **US-001:** Como dono ou secretária, quero acessar a lista de fornecedores para visualizar todos os fornecedores cadastrados, facilitando o controle de estoque e financeiro. [Veja o caso de uso](use-cases-specifications#uc-001)
 - **US-002:** Como dono ou secretária, quero pesquisar fornecedores por nome (PF) ou razão social (PJ) para encontrar rapidamente o fornecedor desejado. [Veja o caso de uso](use-cases-specifications#uc-001)
@@ -12,7 +13,8 @@
 
 [Regras de Negocio](business-rules#rf001) | [Matriz de Rastreabilidade](requirements-traceability#rf001)
 
-## RF002 - Manter Clientes {#rf002}
+## RF002
+**Manter Clientes**
 
 - **US-006:** Como dono ou secretária, quero acessar a lista de clientes para visualizar todos os clientes cadastrados, facilitando o controle de estoque e financeiro. [Veja o caso de uso](use-cases-specifications#uc-002)
 - **US-007:** Como dono ou secretária, quero pesquisar clientes por nome (PF) ou razão social (PJ) para encontrar rapidamente o cliente desejado. [Veja o caso de uso](use-cases-specifications#uc-002)
@@ -22,7 +24,8 @@
 
 [Regras de Negocio](business-rules#rf002) | [Matriz de Rastreabilidade](requirements-traceability#rf002)
 
-## RF003 - Manter Entradas {#rf003}
+## RF003
+**Manter Entradas**
 
 - **US-011:** Como dono ou secretária, quero cadastrar entradas de leite no sistema para garantir o controle da matéria-prima destinada à produção. [Veja o caso de uso](use-cases-specifications#uc-003)
 - **US-012:** Como dono ou secretária, quero listar todas as entradas de leite para acompanhar o histórico de recebimentos. [Veja o caso de uso](use-cases-specifications#uc-004)
@@ -31,7 +34,8 @@
 
 [Regras de Negocio](business-rules#rf003) | [Matriz de Rastreabilidade](requirements-traceability#rf003)
 
-## RF004 - Manter Saídas {#rf004}
+## RF004
+**Manter Saídas**
 
 - **US-015:** Como dono ou secretária, quero registrar as saídas de produtos (queijos, cremes) para manter o controle de vendas e estoque. [Veja o caso de uso](use-cases-specifications#uc-006)
 - **US-016:** Como dono ou secretária, quero listar todas as saídas de produtos para acompanhar o histórico de vendas. [Veja o caso de uso](use-cases-specifications#uc-007)
@@ -40,20 +44,23 @@
 
 [Regras de Negocio](business-rules#rf004) | [Matriz de Rastreabilidade](requirements-traceability#rf004)
 
-## RF005 - Controle de Produção {#rf005}
+## RF005
+**Controle de Produção**
 
 - **US-019:** Como dono ou secretária, quero visualizar a quantidade de leite disponível e os últimos resultados de produção para planejar a produção diária. [Veja o caso de uso](use-cases-specifications#uc-009)
 - **US-020:** Como dono ou secretária, quero acessar rapidamente as funções de separar matéria-prima e lançar resultados de produção para agilizar o processo produtivo. [Veja o caso de uso](use-cases-specifications#uc-009)
 
 [Regras de Negocio](business-rules#rf005) | [Matriz de Rastreabilidade](requirements-traceability#rf005)
 
-## RF006 - Separar Matéria-prima {#rf006}
+## RF006
+**Separar Matéria-prima**
 
 - **US-021:** Como dono ou secretária, quero separar a quantidade de leite para produção de cada tipo de queijo, garantindo que não ultrapasse o disponível na plataforma. [Veja o caso de uso](use-cases-specifications#uc-010)
 
 [Regras de Negocio](business-rules#rf006) | [Matriz de Rastreabilidade](requirements-traceability#rf006)
 
-## RF007 - Lançar Resultados de Produção {#rf007}
+## RF007
+**Lançar Resultados de Produção**
 
 - **US-022:** Como dono ou secretária, quero lançar os resultados de produção de queijos e creme, vinculando-os às separações de matéria-prima realizadas, para manter o histórico e controle de produção. [Veja o caso de uso](use-cases-specifications#uc-011)
 
