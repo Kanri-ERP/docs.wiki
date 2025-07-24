@@ -1,5 +1,3 @@
-## Sobre
-
 **Kanri Gestão Inteligente** é um sistema desenvolvido para informatizar e integrar os processos de gestão de uma fábrica de laticínios, abrangendo:
 
 - Cadastro e manutenção de fornecedores e clientes;
