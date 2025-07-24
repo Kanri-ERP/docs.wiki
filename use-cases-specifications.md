@@ -2,9 +2,9 @@
 
 # Especificação dos Casos de Uso
 
-## RF001 - Manter Fornecedores
+## RF001 - Manter Fornecedores {#rf001}
 
-### UC-001 - Listar Fornecedores
+### UC-001 - Listar Fornecedores {#uc-001}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Usuário autenticado e com permissão de acesso ao menu Fornecedores.
 - **Fluxo Principal:**
@@ -26,11 +26,11 @@
 
 **Histórias de Usuário Relacionadas:** [US-001](user-stories#us-001) [US-002](user-stories#us-002) [US-003](user-stories#us-003) [US-004](user-stories#us-004) [US-005](user-stories#us-005)
 
-[Histórias de Usuário](user-stories#rf001---manter-fornecedores) | [Regras de Negócio](business-rules#rf001---manter-fornecedores) | [Matriz de Rastreabilidade](requirements-traceability#rf001---manter-fornecedores)
+[Histórias de Usuário](user-stories#rf001) | [Regras de Negócio](business-rules#rf001) | [Matriz de Rastreabilidade](requirements-traceability#rf001)
 
-## RF002 - Manter Clientes
+## RF002 - Manter Clientes {#rf002}
 
-### UC-002 - Listar Clientes
+### UC-002 - Listar Clientes {#uc-002}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Usuário autenticado e com permissão de acesso ao menu Clientes.
 - **Fluxo Principal:**
@@ -52,11 +52,11 @@
 
 **Histórias de Usuário Relacionadas:** [US-006](user-stories#us-006) [US-007](user-stories#us-007) [US-008](user-stories#us-008) [US-009](user-stories#us-009) [US-010](user-stories#us-010)
 
-[Histórias de Usuário](user-stories#rf002---manter-clientes) | [Regras de Negócio](business-rules#rf002---manter-clientes) | [Matriz de Rastreabilidade](requirements-traceability#rf002---manter-clientes)
+[Histórias de Usuário](user-stories#rf002) | [Regras de Negócio](business-rules#rf002) | [Matriz de Rastreabilidade](requirements-traceability#rf002)
 
-## RF003 - Manter Entradas
+## RF003 - Manter Entradas {#rf003}
 
-### UC-003 - Cadastrar Entrada
+### UC-003 - Cadastrar Entrada {#uc-003}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Usuário autenticado e com permissão de cadastro.
 - **Fluxo Principal:**
@@ -69,9 +69,9 @@
 
 **Histórias de Usuário Relacionadas:** [US-011](user-stories#us-011)
 
-[Histórias de Usuário](user-stories#rf003---manter-entradas) | [Regras de Negócio](business-rules#rf003---manter-entradas) | [Matriz de Rastreabilidade](requirements-traceability#rf003---manter-entradas)
+[Histórias de Usuário](user-stories#rf003) | [Regras de Negócio](business-rules#rf003) | [Matriz de Rastreabilidade](requirements-traceability#rf003)
 
-### UC-004 - Listar Entradas
+### UC-004 - Listar Entradas {#uc-004}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Usuário autenticado.
 - **Fluxo Principal:**
@@ -83,9 +83,9 @@
 
 **Histórias de Usuário Relacionadas:** [US-012](user-stories#us-012) [US-013](user-stories#us-013)
 
-[Histórias de Usuário](user-stories#rf003---manter-entradas) | [Regras de Negócio](business-rules#rf003---manter-entradas) | [Matriz de Rastreabilidade](requirements-traceability#rf003---manter-entradas)
+[Histórias de Usuário](user-stories#rf003) | [Regras de Negócio](business-rules#rf003) | [Matriz de Rastreabilidade](requirements-traceability#rf003)
 
-### UC-005 - Editar Entrada
+### UC-005 - Editar Entrada {#uc-005}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Entrada existente.
 - **Fluxo Principal:**
@@ -98,11 +98,11 @@
 
 **Histórias de Usuário Relacionadas:** [US-014](user-stories#us-014)
 
-[Histórias de Usuário](user-stories#rf003---manter-entradas) | [Regras de Negócio](business-rules#rf003---manter-entradas) | [Matriz de Rastreabilidade](requirements-traceability#rf003---manter-entradas)
+[Histórias de Usuário](user-stories#rf003) | [Regras de Negócio](business-rules#rf003) | [Matriz de Rastreabilidade](requirements-traceability#rf003)
 
-## RF004 - Manter Saídas
+## RF004 - Manter Saídas {#rf004}
 
-### UC-006 - Registrar Saída
+### UC-006 - Registrar Saída {#uc-006}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Usuário autenticado e com permissão de registro.
 - **Fluxo Principal:**
@@ -115,9 +115,9 @@
 
 **Histórias de Usuário Relacionadas:** [US-015](user-stories#us-015)
 
-[Histórias de Usuário](user-stories#rf004---manter-saidas) | [Regras de Negócio](business-rules#rf004---manter-saidas) | [Matriz de Rastreabilidade](requirements-traceability#rf004---manter-saidas)
+[Histórias de Usuário](user-stories#rf004) | [Regras de Negócio](business-rules#rf004) | [Matriz de Rastreabilidade](requirements-traceability#rf004)
 
-### UC-007 - Listar Saídas
+### UC-007 - Listar Saídas {#uc-007}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Usuário autenticado.
 - **Fluxo Principal:**
@@ -129,9 +129,9 @@
 
 **Histórias de Usuário Relacionadas:** [US-016](user-stories#us-016) [US-017](user-stories#us-017)
 
-[Histórias de Usuário](user-stories#rf004---manter-saidas) | [Regras de Negócio](business-rules#rf004---manter-saidas) | [Matriz de Rastreabilidade](requirements-traceability#rf004---manter-saidas)
+[Histórias de Usuário](user-stories#rf004) | [Regras de Negócio](business-rules#rf004) | [Matriz de Rastreabilidade](requirements-traceability#rf004)
 
-### UC-008 - Editar Saída
+### UC-008 - Editar Saída {#uc-008}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Saída existente.
 - **Fluxo Principal:**
@@ -144,11 +144,11 @@
 
 **Histórias de Usuário Relacionadas:** [US-018](user-stories#us-018)
 
-[Histórias de Usuário](user-stories#rf004---manter-saidas) | [Regras de Negócio](business-rules#rf004---manter-saidas) | [Matriz de Rastreabilidade](requirements-traceability#rf004---manter-saidas)
+[Histórias de Usuário](user-stories#rf004) | [Regras de Negócio](business-rules#rf004) | [Matriz de Rastreabilidade](requirements-traceability#rf004)
 
-## RF005 - Controle de Produção
+## RF005 - Controle de Produção {#rf005}
 
-### UC-009 - Visualizar Controle Produção
+### UC-009 - Visualizar Controle Produção {#uc-009}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Usuário autenticado.
 - **Fluxo Principal:**
@@ -160,11 +160,11 @@
 
 **Histórias de Usuário Relacionadas:** [US-019](user-stories#us-019) [US-020](user-stories#us-020)
 
-[Histórias de Usuário](user-stories#rf005---controle-de-producao) | [Regras de Negócio](business-rules#rf005---controle-de-producao) | [Matriz de Rastreabilidade](requirements-traceability#rf005---controle-de-producao)
+[Histórias de Usuário](user-stories#rf005) | [Regras de Negócio](business-rules#rf005) | [Matriz de Rastreabilidade](requirements-traceability#rf005)
 
-## RF006 - Separar Matéria-prima
+## RF006 - Separar Matéria-prima {#rf006}
 
-### UC-010 - Separar Matéria-prima
+### UC-010 - Separar Matéria-prima {#uc-010}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Usuário autenticado.
 - **Fluxo Principal:**
@@ -177,11 +177,11 @@
 
 **Histórias de Usuário Relacionadas:** [US-021](user-stories#us-021)
 
-[Histórias de Usuário](user-stories#rf006---separar-materia-prima) | [Regras de Negócio](business-rules#rf006---separar-materia-prima) | [Matriz de Rastreabilidade](requirements-traceability#rf006---separar-materia-prima)
+[Histórias de Usuário](user-stories#rf006) | [Regras de Negócio](business-rules#rf006) | [Matriz de Rastreabilidade](requirements-traceability#rf006)
 
-## RF007 - Lançar Resultados de Produção
+## RF007 - Lançar Resultados de Produção {#rf007}
 
-### UC-011 - Lancar Resultados Producao
+### UC-011 - Lancar Resultados Producao {#uc-011}
 - **Atores:** Dono, Secretária
 - **Pré-condição:** Separação de matéria-prima realizada.
 - **Fluxo Principal:**
@@ -194,4 +194,4 @@
 
 **Histórias de Usuário Relacionadas:** [US-022](user-stories#us-022)
 
-[Histórias de Usuário](user-stories#rf007---lancar-resultados-de-producao) | [Regras de Negócio](business-rules#rf007---lancar-resultados-de-producao) | [Matriz de Rastreabilidade](requirements-traceability#rf007---lancar-resultados-de-producao) 
+[Histórias de Usuário](user-stories#rf007) | [Regras de Negócio](business-rules#rf007) | [Matriz de Rastreabilidade](requirements-traceability#rf007) 
